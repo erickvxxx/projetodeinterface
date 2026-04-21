@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Document</title>
+</head>
+
+<body id="bodyindex">
+    <nav>
+        <ul class="menu">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">Movies</a>
+                <ul>
+                    <li><a href="#">All Movies</a></li>
+                    <li><a href="#">Popular</a></li>
+                    <li><a href="#">Recent</a></li>
+                    <li><a href="formulario.html">Submit Media</a></li>                       
+                </ul>
+            </li>
+            <li>
+                <a href="#">TV Series</a>
+                <ul>
+                    <li><a href="#">All TV Series</a></li>
+                    <li><a href="#">Popular</a></li>
+                    <li><a href="#">Recent</a></li>
+                    <li><a href="formulario.html">Submit Media</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <h2 id="Ancora"></h2>
+    <br>
+    <h2>Submit New Media</h2>
+
+    <div class="parent-row">
+        <div class="row">
+            <form action="" class="form">
+                <fieldset>
+                    <div class="radio">
+                        <input id="movie" type="radio" name="ad" value="2">
+                        <label for="movie">Movie</label>
+                    </div>
+                    <div class="radio">
+                        <input id="tvseries" type="radio" name="ad" value="1">
+                        <label for="tvseries">TV Series</label>
+                    </div>
+                    <div>
+                        <label for="name">Name</label>
+                        <input id="name" type="text">
+                    </div>
+                    <div>
+                        <label for="">Description</label>
+                        <textarea name="" id=""></textarea>
+                    </div>
+                    <div>
+                        <p>Genre</p>
+                        <div class="checkbox">
+                            <input type="checkbox" value="">
+                            <label for="">Action</label>
+                        </div>
+                        <div class="checkbox">
+                            <input type="checkbox" value="">
+                            <label for="">Adventure</label>
+                        </div>
+                        <div class="checkbox">
+                            <input type="checkbox" value="">
+                            <label for="">Drama</label>
+                        </div>
+                        <div class="checkbox">
+                            <input type="checkbox" value="">
+                            <label for="">Sci-fi</label>
+                        </div>
+                        <div class="checkbox">
+                            <input type="checkbox" value="">
+                            <label for="">Horror</label>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="">Director</label>
+                        <input type="text">
+                    </div>
+                    <div>
+                        <label for="">Screenwriter</label>
+                        <input type="text">
+                    </div>
+                    <div>
+                        <label for="">Production</label>
+                        <input type="text">
+                    </div>
+                    <div>
+                        <label for="">Actors</label>
+                        <textarea name="" id=""></textarea>
+                    </div>
+                    <div>
+                        <label for="">Age Rating</label>
+                        <select name="" id="">
+                            <option value="">Free for all</option>
+                            <option value="">10+</option>
+                            <option value="">12+</option>
+                            <option value="">14+</option>
+                            <option value="">16+</option>
+                            <option value="">18+</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="">Cover</label>
+                        <input type="file">
+                    </div>
+                    <div class="confirm">
+                        <button class="cancel" type="reset">Reset</button>
+                        <button class="submit" type="submit">Submit</button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

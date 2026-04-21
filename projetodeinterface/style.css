@@ -1,0 +1,346 @@
+* {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+body {
+    background-color: #424549;
+    color: #FFFFFF;
+    margin: 0;
+
+}
+
+
+
+.menu {
+    list-style: none;
+    background-color: #1e2124;
+    height: 70px;
+    margin: 0px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.menu li {
+    padding: 0;
+}
+
+.menu li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+
+.menu li a:hover {
+    color: #acacac;
+    text-shadow: 0px 0px 5px black;
+}
+
+.menu li ul {
+    position: absolute;
+    top: 50px;
+    background-color: #282b30;
+    display: none;
+    list-style: none;
+    padding: 0;
+}
+
+.menu li::marker {
+    display: none;
+}
+
+.menu li:hover ul {
+    display: block;
+}
+
+h2 {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.fit {
+    display: flex;
+    grid-template-columns: (4px, 1fr);
+    justify-content: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 400px;
+}
+
+.container button {
+    background: none;
+    width: fit-content;
+    height: fit-content;
+    padding: 0;
+    box-shadow: 0px;
+    border: none;
+}
+
+.container a img {
+    border-radius: 15px;
+    object-fit: cover;
+    display: block;
+}
+
+.Midia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 60px 0px;
+    background-image: url(./imagens/pulp_fiction_background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+
+.Midia_beavis {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 60px 20px;
+    background-image: url(./imagens/beavis_and_butt_head_background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+
+.Info h2 {
+    text-align: left;
+    padding-bottom: 20px;
+}
+
+.Info p {
+    max-width: 450px;
+}
+
+.Info {
+    margin-top: -150px;
+}
+
+.Info button {
+    border-radius: 25px;
+    width: 180px;
+    height: 40px;
+    font-size: 16px;
+    background-color: #282b30;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.Info a {
+    text-decoration: none;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 40px;
+}
+
+.Midia img {
+    border-radius: 15px;
+}
+
+.Midia_beavis img {
+    border-radius: 15px;
+}
+
+#video {
+    display: flex;
+    justify-content: center;
+    padding: 450px 0;
+}
+
+.Midia2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.Midia2 img {
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    gap: 80px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.card {
+    background-color: #282b30;
+    height: 480px;
+    width: 250px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    -webkit-box-shadow: 0px 5px 25px 5px rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 5px 25px 5px rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.card:hover {
+    scale: 105%;
+    transition: all 300ms;
+    background-color: 	#7289da;
+}
+
+.card img {
+    height: 380px;
+    /*essa imagem é da capa do filme*/
+    object-fit: scale-down;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.footer img {
+    height: 25px;
+    /*essa imagem é classificacao indicativa*/
+    border-radius: 0;
+}
+
+.card strong {
+    font-size: larger;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100%;
+    padding: 0 20px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.footer-content {
+    font-size: small;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
+
+.parent-row {
+    display: flex;
+    margin: 0 5%;
+}
+
+.form fieldset,
+.form input,
+.form textarea,
+.form select {
+    border-radius: 15px;
+}
+
+.form input,
+.form textarea,
+.form select {
+    padding: 8px;
+    background-color: #1e2124;
+    border: none;
+    color: #FFFFFF;
+}
+
+.form div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border-color: #1e2124;
+    border-width: 5px;
+}
+
+.confirm {
+    flex-direction: row !important;
+    justify-content: space-around;
+}
+
+.confirm button {
+    border-radius: 10px;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.cancel {
+    color: #FFFFFF;
+    background-color: #dc143c;
+}
+
+.submit {
+    background-color: #44e04c;
+}
+
+.lorem {
+    display: flex;
+    width: 100;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lorem p {
+    max-width: 600px;
+}
+
+.list {
+    max-width: 600px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.radio {
+    display: flex;
+    flex-direction: row !important;
+}
+
+.checkbox {
+    display: flex;
+    flex-direction: row !important;
+}
+
+
+.table-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+}
+
+.row2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
